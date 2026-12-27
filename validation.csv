@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,valid,valid,PASS,validate() returned valid
+T02,Missing or empty input,missing input,missing input,PASS,validate() returned missing input
+T03,Constraint violation,constraint violation,constraint violation,PASS,validate() returned constraint violation

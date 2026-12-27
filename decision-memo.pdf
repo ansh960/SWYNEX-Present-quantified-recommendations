@@ -1,0 +1,31 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1075 >>
+stream
+BT /F1 11 Tf 48 790 Td 16 TL (Decision memo | Retail profitability) Tj T* (Decision requested: Pilot the highest-ranked action, then validate actual net impact.) Tj T* () Tj T* (Observed: 483 valid unique orders from 525 input rows.) Tj T* (Retained revenue 699,180.00 | Gross profit 244,662.88 | Margin 34.99%) Tj T* () Tj T* (Ranked scenarios \(currency units; illustrative, not forecasts\)) Tj T* (1. Prevent 25% of returns | +5,141.80) Tj T* (   25% of returned gross profit recovered; no prevention cost) Tj T* (2. Raise Home prices by 2% | +3,809.00) Tj T* (   2% of retained category revenue; unchanged demand) Tj T* (3. Reduce Home unit costs by 3% | +3,655.31) Tj T* (   3% of retained category cost; unchanged volume) Tj T* () Tj T* (Risks: Price changes may reduce demand. Supplier savings may affect quality. Returns prevention has costs.) Tj T* (Next steps: Run a limited pilot, track margin and volume, and review net costs before scaling.) Tj T* (Scenarios are independent and should not be added. Returned orders contribute zero to retained results.) Tj T* ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+1438
+%%EOF
